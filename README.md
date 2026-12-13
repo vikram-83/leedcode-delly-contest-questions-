@@ -8,7 +8,7 @@ The goal is not just to solve problems, but to understand the **optimal approach
 
 * Solve LeetCode problems consistentl
 * Master advanced DSA patterns
-* Improve problem-solving and logical thinking
+* Improve problem-solving and logical 
 * Learn optimized `O(n)`, `O(n log n)` and advanced solutions
 * Prepare for coding interviews and Online Assessments
 * Maintain a long-term coding streak
