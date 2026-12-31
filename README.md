@@ -10,7 +10,7 @@ The goal is not just to solve problems, but to understand the **optimal approach
 * Master advanced DSA patterns
 * Improve problem-solving and logical 
 * Learn optimized `O(n)`, `O(n log n)` and advanced 
-* Prepare for coding interviews and Online Assessments
+* Prepare for coding interviews and Online Assessment
 * Maintain a long-term coding streak
 
 ---
